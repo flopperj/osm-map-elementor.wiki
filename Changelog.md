@@ -1,4 +1,3 @@
-# Changelog
 Checkout what's new with OSM map widget for Elementor.
 
 ## Version 1.0.2
