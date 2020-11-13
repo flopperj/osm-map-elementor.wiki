@@ -1,5 +1,8 @@
 Checkout what's new with OSM map widget for Elementor.
 
+## Version 1.0.3
+- Added better default styling for map markers
+
 ## Version 1.0.2
 - Added more styling controls for markers.
 - Fixed issue where button could not show up if description wasn't added
