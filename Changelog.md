@@ -1,5 +1,9 @@
 Checkout what's new with OSM map widget for Elementor.
 
+## Version 1.0.4
+- **NEW:** Can now add custom marker icons. Available Icon types: **Default**, **Font Awesome** and **Custom Image**.
+- Added margin and padding controls on marker popup content description.
+
 ## Version 1.0.3
 - Added better default styling for map markers
 
