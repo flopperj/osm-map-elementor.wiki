@@ -2,6 +2,7 @@ Checkout what's new with OSM map widget for Elementor.
 
 ## Version 1.0.4
 - **NEW:** Can now add custom marker icons. Available Icon types: **Default**, **Font Awesome** and **Custom Image**.
+- The default map (or map without coordinates) will show a marker pinned on the map based on the client browser's IP address.
 - Added margin and padding controls on marker popup content description.
 
 ## Version 1.0.3
