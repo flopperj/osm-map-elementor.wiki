@@ -1,5 +1,11 @@
 Checkout what's new with OSM map widget for Elementor.
 
+## Version 1.0.5
+- jQuery dependency bugfix
+- **NEW:** Introduced visibility toggle for markers
+<img src="https://raw.githubusercontent.com/flopperj/osm-map-elementor/master/assets/marker_visibility_toggle.jpg" width="250px" height="auto" />
+
+
 ## Version 1.0.4
 - **NEW:** Can now add custom marker icons. Available Icon types: **Default**, **Font Awesome** and **Custom Image**.
 - **NEW:** The default map (or map without coordinates) will show a marker pinned on the map based on the client browser's IP address.
