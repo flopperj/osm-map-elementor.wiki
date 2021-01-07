@@ -2,6 +2,7 @@ Checkout what's new with OSM map widget for Elementor.
 
 ## Version 1.0.5
 - jQuery dependency bugfix
+- Bugfix on php `array_key_exists` warning that previously popped up on pages with OSM map widget
 - **NEW:** Introduced visibility toggle for markers
 <img src="https://raw.githubusercontent.com/flopperj/osm-map-elementor/master/assets/marker_visibility_toggle.jpg" width="250px" height="auto" />
 
