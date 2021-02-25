@@ -8,7 +8,7 @@ Checkout what's new with OSM map widget for Elementor.
 - **NEW:** tooltip / popup behavior for markers
 <img src="https://raw.githubusercontent.com/flopperj/osm-map-elementor/master/assets/marker_behavior.jpg" width="250px" height="auto" />
 
-- Bugfix to accent / apostrophes breaking marker renderings
+- Bugfix to accent / apostrophes in title or descriptions breaking marker renderings
 
 ## Version 1.0.5
 - jQuery dependency bugfix
