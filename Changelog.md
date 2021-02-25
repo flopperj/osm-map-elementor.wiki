@@ -1,4 +1,14 @@
 Checkout what's new with OSM map widget for Elementor.
+## Version 1.0.6
+- **NEW:** Zoom Control toggle
+- **NEW:** Scroll Zoom toggle
+- **NEW:** Pan control toggle
+<img src="https://raw.githubusercontent.com/flopperj/osm-map-elementor/master/assets/zoom_pan_controls.jpg" width="250px" height="auto" />
+
+- **NEW:** tooltip / popup behavior for markers
+<img src="https://raw.githubusercontent.com/flopperj/osm-map-elementor/master/assets/marker_behavior.jpg" width="250px" height="auto" />
+
+- Bugfix to accent / apostrophes breaking marker renderings
 
 ## Version 1.0.5
 - jQuery dependency bugfix
