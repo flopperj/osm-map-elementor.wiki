@@ -9,6 +9,7 @@ Checkout what's new with OSM map widget for Elementor.
 <img src="https://raw.githubusercontent.com/flopperj/osm-map-elementor/master/assets/marker_behavior.jpg" width="250px" height="auto" />
 
 - Bugfix to accent / apostrophes in title or descriptions breaking marker renderings
+- Use Nairobi, Kenya as default city on map creation.
 
 ## Version 1.0.5
 - jQuery dependency bugfix
