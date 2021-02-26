@@ -10,6 +10,7 @@ Checkout what's new with OSM map widget for Elementor.
 
 - Bugfix to accent / apostrophes in title or descriptions breaking marker renderings
 - Use Nairobi, Kenya as default city on map creation.
+- Bugfix to maps not rendering while on Safari due to js dependencies loading at later times.
 
 ## Version 1.0.5
 - jQuery dependency bugfix
