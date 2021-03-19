@@ -1,4 +1,7 @@
 Checkout what's new with OSM map widget for Elementor.
+## Version 1.0.7
+- **NEW:** Set different zoom levels for mobile/tablet viewport
+
 ## Version 1.0.6
 - **NEW:** Zoom Control toggle
 - **NEW:** Scroll Zoom toggle
