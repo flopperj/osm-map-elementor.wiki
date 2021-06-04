@@ -1,4 +1,9 @@
 Checkout what's new with OSM map widget for Elementor.
+## Version 1.0.8
+- Fixed parse error that was introduced by an unnecessary space in source code.
+- **NEW:** Added ability to open marker links on the same window or new tab/window
+<img src="https://raw.githubusercontent.com/flopperj/osm-map-elementor/master/assets/button_url_target.jpg" width="250px" height="auto" />
+
 ## Version 1.0.7
 - **NEW:** Set different zoom levels for mobile/tablet viewport
 
