@@ -1,4 +1,7 @@
 Checkout what's new with OSM map widget for Elementor.
+## Version 1.0.9
+- Resolved deprecated calls/references
+
 ## Version 1.0.8
 - Fixed parse error that was introduced by an unnecessary space in source code.
 - **NEW:** Added ability to open marker links on the same window or new tab/window
