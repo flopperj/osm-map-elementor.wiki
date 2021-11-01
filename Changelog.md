@@ -1,4 +1,7 @@
 Checkout what's new with OSM map widget for Elementor.
+## Version 1.0.10
+- Custom OSM Servers in the Settings by [Niklas Meyer](https://github.com/QuoterMusic)
+
 ## Version 1.0.9
 - Resolved deprecated calls/references
 
