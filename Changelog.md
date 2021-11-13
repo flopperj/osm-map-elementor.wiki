@@ -1,4 +1,24 @@
 Checkout what's new with OSM map widget for Elementor.
+## Version 1.0.11
+**Behavior**
+- Added Static Popup Label (with and without Close Button)
+
+**Marker Title**
+- Added Title Alignment Option
+
+**New Free Map Tiles**
+- Added Stamen Toner
+- Added Stamen Terrain
+- Added Stamen Watercolor
+
+**GDPR Support**
+
+The plugin supports Tiles Proxy for OpenStreetMap
+You only need to set the Tiles (caching) url as Custom Map Tile URL.
+The CSS and JS files are not needed as they are already included in OSM Map Widget for Elementor.
+
+Updates by [Niklas Meyer](https://github.com/QuoterMusic)
+
 ## Version 1.0.10
 - Custom OSM Servers in the Settings by [Niklas Meyer](https://github.com/QuoterMusic)
 
