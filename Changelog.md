@@ -1,4 +1,21 @@
 Checkout what's new with OSM map widget for Elementor.
+
+## Version 1.1
+Tested up to Wordpress 6.1.1
+- Change ACT Innovate to Plugin Contributors
+- Change URL to Plugin Contributors
+
+Update Assets [@QuoterMusic](https://github.com/QuoterMusic)
+- Update Leaflet to 1.9.3
+- Update Font Awesome to 6.2.1
+
+Elementor Deprecations [@QuoterMusic](https://github.com/QuoterMusic)
+- Fix Deprecated Function
+- Plugin Requires now Elementor Version 3.2+
+
+Enable Dynamic Content / ACF  [@Horrizon2k](https://github.com/Horrizon2k)
+- Add Dynamic Arguments to the Fields
+
 ## Version 1.0.11
 **Behavior**
 - Added Static Popup Label (with and without Close Button)
