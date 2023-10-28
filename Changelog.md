@@ -1,4 +1,17 @@
 Checkout what's new with OSM map widget for Elementor.
+## Version 1.2
+Map Tiles Optimization
+
+Tested up to Wordpress 6.4
+- Plugin Requires now Elementor Version 3.5
+- Changing the Font Awesome file path (Version number removed)
+
+Update Assets
+- Update Leaflet to 1.9.4
+- Update Font Awesome to 6.4.2
+
+Elementor Deprecations
+- Fix Elementor Deprecations
 
 ## Version 1.1
 Tested up to Wordpress 6.1.1
