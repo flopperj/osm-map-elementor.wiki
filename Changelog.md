@@ -1,4 +1,9 @@
 Checkout what's new with OSM map widget for Elementor.
+
+## Version 1.2.1
+- Remove & Fix Deprecated code
+- Update readme.txt 
+
 ## Version 1.2
 Map Tiles Optimization
 
