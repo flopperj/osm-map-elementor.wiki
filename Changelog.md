@@ -1,5 +1,9 @@
 Checkout what's new with OSM map widget for Elementor.
 
+## Version 1.2.2
+- Tested up to Wordpress 6.4.3
+- Fix Map not show in front-end
+
 ## Version 1.2.1
 - Remove & Fix Deprecated code
 - Update readme.txt 
