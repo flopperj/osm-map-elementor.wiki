@@ -1,5 +1,10 @@
 Checkout what's new with OSM map widget for Elementor.
 
+## Version 1.3.0
+- Security Update ([Information](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/osm-map-elementor/osm-map-widget-for-elementor-122-authenticated-contributor-stored-cross-site-scripting-via-id-parameter))
+- Code Optimization
+- Tested up to Wordpress 6.5.4
+
 ## Version 1.2.2
 - Tested up to Wordpress 6.4.3
 - Fix Map not show in front-end
