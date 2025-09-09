@@ -1,5 +1,20 @@
 Checkout what's new with OSM map widget for Elementor.
 
+## Version 1.3.1
+- SECURITY: Fixed stored XSS vulnerability in Button URL field
+- SECURITY: Added proper input sanitization and output escaping for all user inputs
+- SECURITY: Fixed Open Redirect vulnerability in admin settings
+- SECURITY: Added CSRF protection with nonce verification
+- SECURITY: Fixed unescaped output in JavaScript contexts
+- SECURITY: Added comprehensive array key validation to prevent PHP warnings
+- IMPROVEMENT: Added proper version parameters to all enqueued scripts and styles
+- IMPROVEMENT: Set scripts to load in footer for better performance
+- IMPROVEMENT: Enhanced error handling and defensive programming practices
+- IMPROVEMENT: Updated tested WordPress version to 6.6
+- BUGFIX: Fixed undefined array key warnings for zoom and height settings
+- BUGFIX: Fixed null value access warnings in marker processing
+- BUGFIX: Improved form action URL handling with proper fallbacks
+
 ## Version 1.3.0
 - Security Update ([Information](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/osm-map-elementor/osm-map-widget-for-elementor-122-authenticated-contributor-stored-cross-site-scripting-via-id-parameter))
 - Code Optimization
