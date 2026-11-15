@@ -1,5 +1,17 @@
 Checkout what's new with OSM map widget for Elementor.
 
+## Version 1.4.0
+- COMPAT: Tested with WordPress 7.1 and Elementor 4.4.
+- REQUIREMENTS: WordPress 6.8+, PHP 7.4+ and Elementor 3.30+.
+- FIX: Fatal error on PHP 8 when a marker has invalid coordinates. Such markers are now skipped.
+- FIX: Tablet and mobile zoom levels now apply.
+- FIX: Saving the settings page redirects correctly and shows the confirmation notice.
+- SECURITY: Marker button links only allow http, https, mailto and tel URLs, and the link target is restricted to the same or a new tab.
+- SECURITY: Marker titles in the Elementor panel are escaped, and tile and API key settings are encoded for the script context.
+- IMPROVEMENT: Updated Font Awesome to 6.7.2 and mapbox-gl to 1.13.3, and removed unused library files to reduce the plugin size.
+- IMPROVEMENT: Map scripts are added with WordPress script APIs.
+- IMPROVEMENT: The text domain is now `osm-map-elementor`, so existing translations of the plugin can be loaded. Several notices were reworded and need re-translating.
+
 ## Version 1.3.1
 - SECURITY: Fixed stored XSS vulnerability in Button URL field
 - SECURITY: Added proper input sanitization and output escaping for all user inputs
