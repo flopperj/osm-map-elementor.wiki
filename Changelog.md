@@ -1,5 +1,8 @@
 Checkout what's new with OSM map widget for Elementor.
 
+## Version 1.5.0
+- NEW: Marker Size setting for the Default and Font Awesome marker icons. It scales the whole marker from 25% to 200%, and popups and tooltips follow the new size. Existing maps keep their current marker size. The Font Awesome Icon Size setting now scales together with the pin. Thanks to [@xanhcloud24](https://github.com/xanhcloud24).
+
 ## Version 1.4.1
 - IMPROVEMENT: Links that open in a new tab, such as map attributions and settings page links, now use rel="noopener noreferrer". The marker button uses rel="noopener" when it opens a new tab. Thanks to [@frapsd](https://github.com/frapsd).
 
