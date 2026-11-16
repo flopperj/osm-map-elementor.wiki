@@ -1,5 +1,8 @@
 Checkout what's new with OSM map widget for Elementor.
 
+## Version 1.4.1
+- IMPROVEMENT: Links that open in a new tab, such as map attributions and settings page links, now use rel="noopener noreferrer". The marker button uses rel="noopener" when it opens a new tab. Thanks to [@frapsd](https://github.com/frapsd).
+
 ## Version 1.4.0
 - COMPAT: Tested with WordPress 7.1 and Elementor 4.4.
 - REQUIREMENTS: WordPress 6.8+, PHP 7.4+ and Elementor 3.30+.
